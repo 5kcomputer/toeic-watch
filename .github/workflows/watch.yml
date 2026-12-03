@@ -1,7 +1,7 @@
 name: toeic-watch
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "7-59/10 * * * *"
   workflow_dispatch:
 jobs:
   check:
